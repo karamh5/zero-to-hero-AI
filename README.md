@@ -57,4 +57,9 @@ the architecture, the numbers. This top-level page is just the front door.
   faults on FordA, and an LSTM forecasts temperature 12 hours ahead on the
   Jena Climate data.
 
+- **[Shadowbox](https://github.com/karamh5/Shadowbox)**: box a 3D game with
+  your body. A webcam and a Raspberry Pi read your punches with an INT8
+  classifier, and the opponent is a PPO policy distilled to 10.6 KB with an
+  out-of-distribution safety monitor. Lives in its own repo.
+
 More projects will land here over time!
