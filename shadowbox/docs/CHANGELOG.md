@@ -7,6 +7,7 @@
   Added `pi_main.py --log-states`, `opponent/ood_live.py` (refit on real play), `opponent/human_proxy.py` (camera-player proxy), `docs/OOD_MONITOR.md`.
 - `PiLink` sends a fight flag `f`; `pi_main.py` skips non-fight states. `pi_opponent_log_*.csv` gained a `fight` column. (C# not compiled by me.)
 - Energy section of the report replaced by a cited upper bound; Outstanding table updated.
+- Added `pose/pareto.py` + `pose/results/pareto.png`, `pi/workout_summary.py` + `docs/WORKOUT_LOG.md`, `docs/GENAI_DECLARATION.md`.
 - Added `docs/FINAL_REPORT.md`, `SUBMISSION.md`, `README.md`; copied live logs to `reports/pi_live/`.
 
 ## 2026-12-03 (night 10) — Damage rebalance: uppercuts > hooks > jabs

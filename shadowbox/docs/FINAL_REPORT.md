@@ -24,7 +24,10 @@ inverted USB camera; mirrored rear-hook animation; cross removed from the player
 (jab 4, hooks 18/21, uppercuts 24/28); `ComboSystem` writes Idle during a committed punch (fixed endless repeated punches);
 hold Space 3 s to skip the intro; punch test ground (`SHADOWBOX > Punch Test Ground`). Log: `docs/CHANGELOG.md`.
 
+Extras: Pareto plot `pose/results/pareto.png`, workout log `docs/WORKOUT_LOG.md`, GenAI declaration draft `docs/GENAI_DECLARATION.md`.
+
 ## Limitations (read these)
+0. **Research question unanswered:** the human test (fallback on vs off, points, monitor firing on humans vs bots) was not run. No video, no IEEE-format paper, no continual-learning stretch.
 1. **The OOD monitor is not validated for humans.** It fired on 100 % of live decisions, so the backup bot used to play instead of
    the policy. Fixed to log-only until refitted on live play (`docs/OOD_MONITOR.md`). Win rates above are against scripted bots, not people.
 2. **No self-play ELO.** The self-play build predates the reward fix; rebuilding needs the Unity Editor.

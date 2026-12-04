@@ -360,4 +360,8 @@ question. Characters and animations are from Adobe Mixamo under the author's acc
 | OOD monitor validated against a human | **done, negative result**: it fires on 100 % of human decisions; `auto` fallback now only logs until refitted on live play; `docs/OOD_MONITOR.md` |
 | Energy per decision | cited upper bound 1.4 mJ (median), not measured; section 6 |
 | Self-play ELO under the corrected reward | **not done**: `build/selfplay` was compiled before the reward fix and rebuilding needs the Unity Editor; the single-agent training build has the fixed reward |
+| Pareto plot (accuracy, latency, estimated energy) | done: `pose/results/pareto.png`, from `pose/pareto.py`; energy is proportional to latency |
+| 4-bit quantisation | simulated only (own NumPy quantizer, w4/a8, section 2 of `PART4_RESULTS.md`); not run on the Pi |
+| Human test, fallback on vs off (points) | **not done**: needs the live-refit monitor and played rounds |
+| Workout log | done: `docs/WORKOUT_LOG.md` |
 | `cross` / `jab` test classes in the 6.6 FPS build | below target (12 / 27 windows); the cross was removed from the camera player, jab remains |
