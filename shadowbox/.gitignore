@@ -1,1 +1,52 @@
-miniconda/ 
+miniconda/
+
+# --- Python ---
+__pycache__/
+*.pyc
+
+# --- Part 4: your recordings and everything regenerable from them ---
+# data/raw is NEVER committed: it is your own camera footage-derived landmarks.
+pose/data/raw/
+pose/data/raw_backup/
+pose/data/*.npz
+pose/data/speed_thr.txt
+pose/results/
+pose/*.pt
+pose/*.onnx
+pose/*.tflite
+
+# --- Part 5: training output ---
+opponent/data/
+opponent/results/
+opponent/*.onnx
+results/
+
+# --- Part 6: link logs ---
+SHADOWBOX/rtt_log.csv
+SHADOWBOX/match_log.csv
+
+# --- Unity generated (was in the misnamed game/game.gitignore, which git never read) ---
+SHADOWBOX/[Ll]ibrary/
+SHADOWBOX/[Tt]emp/
+SHADOWBOX/[Oo]bj/
+SHADOWBOX/[Bb]uild/
+SHADOWBOX/[Bb]uilds/
+SHADOWBOX/[Ll]ogs/
+SHADOWBOX/[Uu]ser[Ss]ettings/
+SHADOWBOX/*.csproj
+SHADOWBOX/*.sln
+SHADOWBOX/.vs/
+
+# --- Large art: ~300 MB of Mixamo FBX. Kept out of GitHub by decision 2026-12-02.
+# A fresh clone will NOT be runnable without these; see README. ---
+SHADOWBOX/Assets/Models/
+SHADOWBOX/Assets/Models.meta
+SHADOWBOX/Assets/Animations/
+SHADOWBOX/Assets/Animations.meta
+SHADOWBOX/Assets/Characters/
+SHADOWBOX/Assets/Characters.meta
+SHADOWBOX/Assets/ThirdParty/
+SHADOWBOX/Assets/ThirdParty.meta
+
+# Standalone training build (regenerable, large)
+build/
