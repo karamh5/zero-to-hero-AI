@@ -52,7 +52,7 @@ public class ShadowAgent : Agent
         float dealt = prevTheirs - me.opponent.health, taken = prevMine - me.health;
         AddReward(0.02f * dealt - 0.02f * taken);       // damage dealt minus damage taken
 
-        // ---- REWARD CHANGE 2026-12-02, approved by Karam. See docs/PART5_RESULTS.md section 3. ----
+        // ---- REWARD CHANGE 2026-12-02, approved by Karam. See docs/Opponent.md section 3. ----
         // The old time cost of -0.0002 made a full 20 s stalemate cost only -0.04, while a single
         // jab is worth +0.08. Stalling was therefore almost free and closing distance was risky, so
         // PPO correctly learned to stand at 2.4 m (outside the 1.45 m reach) spamming LeadHook and

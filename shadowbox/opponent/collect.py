@@ -2,14 +2,14 @@
   python collect.py --teacher results/shadowbox_ppo/ShadowBoxer.onnx --bots 0 1 2 --episodes 60 --out data/policy_data.npz
   python collect.py --teacher ... --bots 3 4 --episodes 40 --out data/heldout.npz       (held-out bots for the OOD monitor)"""
 import argparse, os, numpy as np
-from env_utils import connect, play, MlAgentsOnnx
+from game_link import connect, play, MlAgentsOnnx
 
 ap = argparse.ArgumentParser(); ap.add_argument("--teacher", required=True); ap.add_argument("--bots", type=int, nargs="+", required=True)
 ap.add_argument("--episodes", type=int, default=60); ap.add_argument("--out", required=True)
 ap.add_argument("--sampled", action="store_true", help="record the teacher's SAMPLED action instead of its argmax")
 a = ap.parse_args()
 env, params, name = connect(); teacher = MlAgentsOnnx(a.teacher)
-# Clone the teacher's argmax, not a fresh sample - see the note in env_utils.MlAgentsOnnx.
+# Clone the teacher's argmax, not a fresh sample - see the note in game_link.MlAgentsOnnx.
 teacher.deterministic = not a.sampled
 X, A, B = [], [], []
 for bot in a.bots:

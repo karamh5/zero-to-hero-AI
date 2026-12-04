@@ -11,7 +11,7 @@ using UnityEngine.Rendering;
 //
 //  Runs AFTER ShowGraphics and replaces its procedurally generated materials with real
 //  photo-scanned PBR textures from ambientCG, plus a Poly Haven HDRI for image-based lighting.
-//  Everything here is CC0 - see docs/ASSET_LICENSES.md.
+//  Everything here is CC0 - see docs/Licenses.md.
 //
 //  WHY THIS IS A SEPARATE COMPONENT (again):
 //    * ShowGraphics' procedural materials remain the fallback. If the ThirdParty folder is

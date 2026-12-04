@@ -11,7 +11,7 @@ from sklearn.metrics import f1_score, confusion_matrix
 # Set to "student" on 2026-12-02 by Karam's decision. Distillation measurably HURT on this task
 # (the task is saturated, so the teacher's soft targets add nothing while the KD term pulls the
 # student off the true labels). distill.py still runs and is still reported - it is just not the
-# model that gets deployed. See docs/PART4_RESULTS.md section 3b.
+# model that gets deployed. See docs/Punch-Reader.md section 3b.
 DEPLOY_STUDENT = "student"
 
 

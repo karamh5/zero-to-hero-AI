@@ -1,4 +1,0 @@
-launching standalone env: ..\build\selfplay\SHADOWBOX_selfplay.exe
-behaviours: ['ShadowBoxer?team=1', 'ShadowBoxer?team=0']
-policy as B vs camera proxy: win rate 1.00 over 150 rounds, mean health diff +0.5, 29973 decisions
-saved data/proxy_B_handicap_mirror.npz

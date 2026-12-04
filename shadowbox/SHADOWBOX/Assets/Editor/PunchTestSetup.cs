@@ -45,7 +45,7 @@ public static class PunchTestSetup
 
         // Save under the new name. SaveScene with a path is "save as": Show.unity on disk is untouched.
         if (EditorSceneManager.SaveScene(scene, Target))
-            Debug.Log("PunchTest: ready. Run pi/run_laptop_cam.bat, then press Play. (" + Target + ")");
+            Debug.Log("PunchTest: ready. Run pi/laptop-camera.bat, then press Play. (" + Target + ")");
         else
             Debug.LogError("PunchTest: could not save " + Target);
     }

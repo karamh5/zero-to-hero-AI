@@ -1,6 +1,6 @@
-"""Runs ON THE PI, launched over SSH by ssh_bridge.py on the laptop.
+"""Runs ON THE PI, launched over SSH by pc_bridge.py on the laptop.
 
-Listens on the Pi's own loopback for the packets pi_main.py produces, and writes them to stdout
+Listens on the Pi's own loopback for the packets main.py produces, and writes them to stdout
 as [2-byte big-endian length][payload]. SSH carries stdout back to the laptop.
 
 WHY: Windows Firewall on the laptop blocks INBOUND UDP for both Unity and python.exe on the
@@ -9,7 +9,7 @@ connection from the laptop, which the firewall always permits - so sending the d
 the SSH channel sidesteps the problem entirely, on any network profile, with no admin rights.
 It also works unchanged on a locked-down demo network.
 
-    pi_main.py --laptop 127.0.0.1 --port-out 5105     (Pi talks to its own loopback)
+    main.py --laptop 127.0.0.1 --port-out 5105     (Pi talks to its own loopback)
     pi_bridge.py --listen 5105                        (this; forwards loopback -> stdout -> SSH)
 """
 import argparse, socket, sys

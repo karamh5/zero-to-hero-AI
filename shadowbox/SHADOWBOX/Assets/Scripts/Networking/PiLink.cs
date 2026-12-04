@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading;
 using UnityEngine;
 
-// Talks to pi_main.py. Receives on port 5005: your punches/movement and the opponent's moves. Sends the game state to the Pi on 5006.
+// Talks to main.py. Receives on port 5005: your punches/movement and the opponent's moves. Sends the game state to the Pi on 5006.
 public class PiLink : MonoBehaviour
 {
     [System.Serializable] public class Msg { public string type; public int punch = -1; public int move; public int seq; public int opp; public int fb; public float score; public int fired; }
@@ -18,12 +18,12 @@ public class PiLink : MonoBehaviour
     public float sendInterval = 0.1f;                // 10 decisions per second, same as training (DecisionPeriod 5 x 0.02 s)
 
     [Header("where the camera is")]
-    // ThisPC runs the exact same pi_main.py on your laptop instead of the Pi, talking to
+    // ThisPC runs the exact same main.py on your laptop instead of the Pi, talking to
     // 127.0.0.1. Same models, same code - usually a faster camera and a faster CPU, so better
     // detection. The Pi is the one that makes it an edge-AI demo.
     public VisionSource visionSource = VisionSource.RaspberryPi;
     public enum VisionSource { RaspberryPi, ThisPC }
-    // Only used by ThisPC: which camera pi/run_laptop_cam.bat opens. 0 is the built-in webcam,
+    // Only used by ThisPC: which camera pi/laptop-camera.bat opens. 0 is the built-in webcam,
     // 1 and up are USB or virtual cameras. The camera itself is opened by Python, not Unity - this
     // number is shown on screen so the command you run and the setting you chose cannot disagree.
     public int laptopCameraIndex = 0;
@@ -231,15 +231,15 @@ public class PiLink : MonoBehaviour
         {
             bool alive = Time.time - lastOppMsg <= piTimeout;
             // Ticking the box in Unity does NOT start the camera - the Pi has to be running
-            // pi_main.py itself. Say so plainly, because a silent dead link looks identical to
+            // main.py itself. Say so plainly, because a silent dead link looks identical to
             // a broken game.
             stSt.normal.textColor = alive ? new Color(0.55f, 0.9f, 0.6f) : new Color(1f, 0.55f, 0.35f);
             string msg = alive
                 ? string.Format("PI LIVE  |  {0} packets  |  RTT {1:F0} ms  |  guard {2}  |  OOD {3:F1}",
                                 piPackets, lastRttMs, lastFallback == 1 ? "ON" : "off", lastScore)
                 : (visionSource == VisionSource.ThisPC
-                    ? "NO CAMERA DATA - in an Anaconda Prompt run:  pi/run_laptop_cam.bat " + laptopCameraIndex + "   Opponent is on the backup bot."
-                    : "PI NOT SENDING - run pi_main.py on the Pi, then ssh_bridge.py here. Opponent is on the backup bot.");
+                    ? "NO CAMERA DATA - in an Anaconda Prompt run:  pi/laptop-camera.bat " + laptopCameraIndex + "   Opponent is on the backup bot."
+                    : "PI NOT SENDING - run main.py on the Pi, then pc_bridge.py here. Opponent is on the backup bot.");
             GUI.Label(new Rect(20, y - 18f, 900, 20), msg, stSt);
         }
         stSt.normal.textColor = new Color(0.75f, 0.77f, 0.8f);
