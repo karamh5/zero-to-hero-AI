@@ -6,10 +6,10 @@
              ,;LGC080CG8@@@0G0@@@880008@808C,               Intern .... Hexaware · AI Engineer
           .L8880G0GC0@@@@@@@@@8@@@@@880GG8800G;             Thesis .... quantized physical AI
          ;088888@88@@@@@@@@@800@@@@@@888@@@88088C;          ─ Shipped ──────────────────────────────
-       i0@00@@@808@@@@@@@@@8@@@@@@@@@@8@@88800000t          Edge RL ... distilled INT8/INT4 on Pi
+       i0@00@@@808@@@@@@@@@8@@@@@@@@@@8@@88800000t          Edge RL ... distilled INT8 on Pi
       :808808@@@@@@@@@@@@@@@@@@@@@@@@@@@@@808@@88f,         Vision .... YOLO teacher → student
      ,C808@@8@@@@@88@@008@@@@@@@@@@@888@@@@@@@@8888L,       Quantum ... hybrid quantum neurons
-     t@@88@@@@8LfLCCCCGG88G08008@GC000G0CC0@@@@@@@80:       Robotics .. Battle bot CV <50 ms
+     t@@88@@@@8LfLCCCCGG88G08008@GC000G0CC0@@@@@@@80:       Robotics .. Battle bot CV
      :L@@@@@@@Li11ii11fLftffCGGCf111i;;ii1L8@@@@@8@t        Photonics . Photonic Integrated Circuit
        t@@@@8tL088@@88800LtttttfCCGG00GG0C1L@@@@@0f.        Agents .... self-improving loop + RAG
         iL8@1,;iifLCGGGGGCt111fCGGGGCftt1tii0@@@@i          ─ Stack ────────────────────────────────
