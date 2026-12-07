@@ -49,9 +49,10 @@ with its own README. This page is the front door.
   classifier, and the opponent is a PPO policy distilled to 10.6 KB with an
   out-of-distribution safety monitor.
 
-- **[RoboStrike](https://github.com/karamh5/RoboStrike)** — computer vision
-  for HEAT Robotics' RoboMaster battle robot: YOLO detection of armor plates
-  and plate numbers, trained in three stages.
+- **[NEXUS](https://github.com/karamh5/NEXUS)** — a black-and-white lifestyle
+  app I open from my phone. Study, gym, French, chess, reading and the daily
+  plan each get their own section, and every log lives in the app's own
+  database.
 
 - **[VisDrone-detection](https://github.com/karamh5/VisDrone-detection)** —
   YOLO11 object detection on VisDrone, a drone-camera dataset full of tiny,
@@ -61,5 +62,12 @@ with its own README. This page is the front door.
   time-series models side by side. A Transformer classifies engine-sensor
   faults on FordA, and an LSTM forecasts temperature 12 hours ahead on the
   Jena Climate data.
+
+- **[RoboStrike](https://github.com/karamh5/RoboStrike)** — computer vision
+  for HEAT Robotics' RoboMaster battle robot: YOLO detection of armor plates
+  and plate numbers, trained in three stages.
+
+- **[Echo](https://github.com/karamh5/Echo)** — an interactive 3D AI version
+  of me, with EchoProof as its guardrail.
 
 More projects will land here over time!
